@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Cybercinecurity</title>
+  <meta name="description" content="Contact Cybercinecurity for cybersecurity awareness questions, safety tips, and digital protection inquiries." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">
+      <span class="logo-mark">◈</span>
+      <span>Cybercinecurity</span>
+    </div>
+
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">◐</button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    </div>
+
+    <nav class="site-nav" id="siteNav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <p class="eyebrow">Get in Touch</p>
+      <h1>Contact Cybercinecurity</h1>
+      <p class="lead">
+        Send a message if you want to ask about cybersecurity awareness, scams, or safe online habits.
+      </p>
+    </section>
+
+    <section class="section contact-layout">
+      <article class="card">
+        <p class="eyebrow">Send a Message</p>
+        <h2>Contact Form</h2>
+
+        <form id="contactForm" novalidate>
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name" />
+
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" />
+
+          <label for="subject">Subject</label>
+          <select id="subject" name="subject">
+            <option value="">Choose a topic</option>
+            <option value="scam">Report a scam</option>
+            <option value="tips">Ask for safety tips</option>
+            <option value="school">School project inquiry</option>
+            <option value="other">Other</option>
+          </select>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="7" placeholder="Write your message"></textarea>
+          <p class="char-count"><span id="charCount">0</span> characters</p>
+
+          <div class="form-actions">
+            <button type="submit" class="btn">Send Message</button>
+            <button type="button" class="btn btn-ghost" id="clearFormBtn">Clear Form</button>
+          </div>
+
+          <p id="formMessage" class="form-message" aria-live="polite"></p>
+        </form>
+      </article>
+
+      <aside class="card">
+        <p class="eyebrow">Other Details</p>
+        <h2>Project Information</h2>
+        <p><strong>Project Name:</strong> Cybercinecurity</p>
+        <p><strong>Focus:</strong> Cybersecurity awareness and digital safety</p>
+        <p><strong>Platform:</strong> GitHub Pages</p>
+        <p><strong>Style:</strong> Cinematic, dark, and elegant</p>
+
+        <div class="contact-note">
+          <h3>Reminder</h3>
+          <p>Always think before clicking suspicious links, downloads, or login requests.</p>
+        </div>
+
+        <button type="button" class="mini-btn" id="copyNoteBtn">Copy Reminder</button>
+        <p id="copyStatus" class="copy-status" aria-live="polite"></p>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Cybercinecurity. Stay safe online.</p>
+  </footer>
+</body>
+</html>

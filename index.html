@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cybercinecurity | Cybersecurity Awareness</title>
+  <meta name="description" content="Cybercinecurity is a cinematic cybersecurity awareness website that helps users spot scams, protect accounts, and build safer digital habits." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">
+      <span class="logo-mark">◈</span>
+      <span>Cybercinecurity</span>
+    </div>
+
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">◐</button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    </div>
+
+    <nav class="site-nav" id="siteNav">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Digital Defense / Awareness / Safety</p>
+          <h1>Stay Alert. Stay Private. Stay Ahead.</h1>
+          <p class="lead">
+            Cybercinecurity is a cinematic cybersecurity awareness site built to help users recognize scams, protect personal data,
+            and make smarter online choices.
+          </p>
+
+          <div class="hero-actions">
+            <a href="about.html" class="btn">Learn More</a>
+            <a href="contact.html" class="btn btn-ghost">Contact Us</a>
+          </div>
+
+          <div class="hero-badges">
+            <span>Phishing Awareness</span>
+            <span>Password Safety</span>
+            <span>Fake Website Detection</span>
+            <span>Social Engineering</span>
+          </div>
+
+          <div class="live-panel">
+            <p id="liveGreeting">Loading greeting...</p>
+            <p id="liveClock">Loading time...</p>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <p class="card-label">Today’s Awareness Focus</p>
+          <h2>Think Before You Click</h2>
+          <p>
+            A single rushed click can expose personal accounts, school work, and private information. Slow down and check every detail.
+          </p>
+
+          <div class="mini-stats">
+            <div>
+              <strong>1</strong>
+              <span>Check sender</span>
+            </div>
+            <div>
+              <strong>2</strong>
+              <span>Verify link</span>
+            </div>
+            <div>
+              <strong>3</strong>
+              <span>Confirm source</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <p class="eyebrow">Threat Awareness</p>
+        <h2>Common Online Threats</h2>
+        <p class="section-copy">
+          These are the dangers people face most often online. Knowing them makes it easier to spot danger early.
+        </p>
+      </div>
+
+      <div class="card-grid">
+        <article class="card threat-card">
+          <span class="card-icon">01</span>
+          <h3>Phishing</h3>
+          <p>Fake emails, messages, or login pages that try to steal passwords, bank details, or personal information.</p>
+          <button class="mini-btn reveal-btn" type="button" data-target="phishingTip">Show tip</button>
+          <p class="more-info" id="phishingTip">Tip: Check the sender carefully and do not trust urgent requests without verification.</p>
+        </article>
+
+        <article class="card threat-card">
+          <span class="card-icon">02</span>
+          <h3>Weak Passwords</h3>
+          <p>Simple passwords are easy to guess, which makes accounts easier to break into.</p>
+          <button class="mini-btn reveal-btn" type="button" data-target="passwordTip">Show tip</button>
+          <p class="more-info" id="passwordTip">Tip: Use long, unique passwords and store them safely with a password manager.</p>
+        </article>
+
+        <article class="card threat-card">
+          <span class="card-icon">03</span>
+          <h3>Fake Websites</h3>
+          <p>Look-alike pages trick people into typing sensitive information into the wrong place.</p>
+          <button class="mini-btn reveal-btn" type="button" data-target="websiteTip">Show tip</button>
+          <p class="more-info" id="websiteTip">Tip: Compare the web address with the real site before typing any password or code.</p>
+        </article>
+
+        <article class="card threat-card">
+          <span class="card-icon">04</span>
+          <h3>Social Engineering</h3>
+          <p>Attackers use trust, emotion, or urgency to make people reveal secrets they should protect.</p>
+          <button class="mini-btn reveal-btn" type="button" data-target="socialTip">Show tip</button>
+          <p class="more-info" id="socialTip">Tip: If someone pressures you to act fast, pause and verify through a trusted channel.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split-section">
+      <div class="card">
+        <p class="eyebrow">Why Awareness Matters</p>
+        <h2>Safety Begins With Attention</h2>
+        <p>
+          Most cyberattacks succeed because someone clicked too fast, trusted the wrong message, or reused a weak password.
+          Awareness is the first layer of defense. A careful user is harder to trick.
+        </p>
+        <p>
+          The goal is not to make people afraid of technology. The goal is to help them use technology with confidence and caution.
+        </p>
+      </div>
+
+      <div class="card">
+        <p class="eyebrow">Cyber Safety Checklist</p>
+        <h2>Quick Habits That Protect You</h2>
+        <ul class="check-list">
+          <li>Use long, unique passwords for every account.</li>
+          <li>Turn on two-factor authentication whenever possible.</li>
+          <li>Check links before clicking them.</li>
+          <li>Never share OTPs, codes, or passwords.</li>
+          <li>Keep your apps and devices updated.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <p class="eyebrow">Interactive Feature</p>
+        <h2>Security Tip Generator</h2>
+        <p class="section-copy">Click the button to show a fresh safety tip.</p>
+      </div>
+
+      <div class="card tip-box">
+        <p id="tipText">Click the button below to receive a cybersecurity tip.</p>
+        <button class="btn" id="newTipBtn" type="button">Show a New Tip</button>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <p class="eyebrow">Mini Quiz</p>
+        <h2>Spot the Scam</h2>
+        <p class="section-copy">Choose the safest action in each situation.</p>
+      </div>
+
+      <div class="card quiz-box">
+        <p class="quiz-question">You receive an email saying your account will be closed in 10 minutes. What should you do first?</p>
+        <div class="quiz-options">
+          <button type="button" class="quiz-option" data-answer="wrong">Click the link immediately</button>
+          <button type="button" class="quiz-option" data-answer="correct">Pause and verify the sender</button>
+          <button type="button" class="quiz-option" data-answer="wrong">Reply with your password</button>
+        </div>
+        <p id="quizResult" class="quiz-result" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="section highlight">
+      <div class="section-header">
+        <p class="eyebrow">Final Message</p>
+        <h2>Stay careful, stay informed, and stay protected.</h2>
+      </div>
+      <p>
+        Cybersecurity awareness is not only for experts. Every user can reduce risk by slowing down, checking details,
+        and thinking before clicking.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Cybercinecurity. Built for cybersecurity awareness.</p>
+  </footer>
+</body>
+</html>
